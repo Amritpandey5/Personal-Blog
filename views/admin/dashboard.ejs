@@ -1,0 +1,11 @@
+<h1>Admin Dashboard</h1>
+<a href="/admin/add">Add New Article</a> | <a href="/admin/logout">Logout</a>
+<ul>
+    <% articles.forEach(article => { %>
+        <li>
+            <%= article.title %> - <%= article.date %>
+            <a href="/admin/edit/<%= article.filename %>">Edit</a>
+            <a href="/admin/delete/<%= article.filename %>">Delete</a>
+        </li>
+    <% }) %>
+</ul>

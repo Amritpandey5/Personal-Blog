@@ -1,0 +1,8 @@
+<h1>Edit Article</h1>
+<form method="POST" action="/admin/edit/<%= article.filename %>">
+    <input type="text" name="title" value="<%= article.title %>" required><br>
+    <textarea name="content" required><%= article.content %></textarea><br>
+    <input type="date" name="date" value="<%= article.date %>" required><br>
+    <button type="submit">Update Article</button>
+</form>
+<a href="/admin/dashboard">Back to Dashboard</a>
